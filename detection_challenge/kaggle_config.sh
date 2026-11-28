@@ -1,1 +1,1 @@
-!ln -s /kaggle/input/datasets/marcogmezhernndez/xview-detection /kaggle/working/xview_detection
+!ln -s /kaggle/input/datasets/marcogmezhernndez/xview-detection /xview_detection
