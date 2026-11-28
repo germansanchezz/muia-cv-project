@@ -1,2 +1,1 @@
-mkdir /kaggle/PROJECT
-!ln -s /kaggle/input/datasets/marcogmezhernndez/xview-detection /kaggle/PROJECT/xview_detection
+!ln -s /kaggle/input/datasets/marcogmezhernndez/xview-detection /kaggle/working/xview_detection

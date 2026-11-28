@@ -1,0 +1,1 @@
+ln -s /home/y404/PROJECT/xview_detection /home/y404/y404813/muia-cv-project/detection_challenge/xview_detection
