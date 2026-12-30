@@ -1,0 +1,10 @@
+{
+  "protocol_tests": 10,
+  "protocol_tests_passed": 10,
+  "python_and_notebook_syntax": "passed",
+  "bash_syntax": "passed",
+  "torch_forward_backward": "not_run: torch and torchvision unavailable",
+  "real_dataset": "not_available",
+  "cuda_training": "not_run",
+  "codabench_submission": "not_run"
+}
