@@ -1,6 +1,0 @@
-__pycache__/
-*.pt
-*_smoke/
-environment.sh
-frcnn-*.out
-frcnn-*.err
